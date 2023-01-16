@@ -34,7 +34,10 @@ If you suppress a field group, you are advised to suppress first the fields of t
 A field can use 
 * 1 (left, center or right), 
 * 2 (left+center, center+right), or 
-* 3 (full row)
+* 3 (full row)<br/>
 columns :<br/>
+6. Fill in the "DB Field Type".
+* if it is a "dropdown" list, you should choose one of the "UNSIGNED" INT, SMALLINT or TINYINT.
+* otherwise, choose the type corresponding to your usage.
 ![Screenshot4](https://github.com/ericferon/glpi-archisw/blob/b94b6b486888d24a7555c9a2563e8b9903142a50/ArchiswConfig-screenshot4.png)<br/>
 ![Screenshot5](https://github.com/ericferon/glpi-archisw/blob/ba838c572acdd5a9ba1d57cd4361117bbf25babd/ArchiswConfig-screenshot5.png)<br/>
