@@ -37,8 +37,9 @@ A field can use
 * 3 (full row)<br/>
 columns :<br/>
 ![Screenshot4](https://github.com/ericferon/glpi-archisw/blob/b94b6b486888d24a7555c9a2563e8b9903142a50/ArchiswConfig-screenshot4.png)<br/>
-6. Fill in the "DB Field Type".
-* if it is a "dropdown" list, you should choose one of the "UNSIGNED" INT, SMALLINT or TINYINT.
+6. Fill in the "DB Field Type".<br/>
+It is mandatory.<br/>
+* if it is a "dropdown" list, you must choose "INT UNSIGNED".
 * otherwise, choose the type corresponding to your usage.
 
 ![Screenshot5](https://github.com/ericferon/glpi-archisw/blob/ba838c572acdd5a9ba1d57cd4361117bbf25babd/ArchiswConfig-screenshot5.png)<br/>
