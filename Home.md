@@ -1,5 +1,5 @@
 Welcome to the glpi-archisw wiki!
 
-**Content**
+# **Content**
 
 ## [[How to customize the fields]]
