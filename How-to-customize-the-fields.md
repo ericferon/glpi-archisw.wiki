@@ -52,7 +52,6 @@ You must choose among :
 * number : the "DB Field Type" must be one of "INT", "SMALLINT", "TINYINT", "INT UNSIGNED", "SMALLINT UNSIGNED", "TINYINT UNSIGNED".<br/>
 * text : the field is displayed on 1 line and the "DB Field Type" must be "varchar(255)".<br/>
 * textarea : the field is displayed on several lines and the "DB Field Type" must be chosen among "TEXT" or "MEDIUMTEXT".<br/>
-* treedropdown : same as dropdown, but the list is a hierarchy.<br/>
 See GLPI's [Search Engine - data types](https://glpi-developer-documentation.readthedocs.io/en/master/devapi/search.html#data-types) documentation for more details.<br/>
 8. Change the field "**Is read-only ?**" from its default value "No" to "Yes", if needed.<br/>
 9. Change the field "**Search allowed**" from its default value "Yes" to "No", if needed.<br/>
@@ -71,6 +70,7 @@ In the last 2 cases, you click on the "+" sign, beside the field.<br/>
 * either your own class name, in CamelCase, that must start with "PluginArchisw".<br/>
 12.3.2 You change "_Has own dropdown_" to "Yes", in the rare cases where the "other asset list" has its own (non-standard) dropdown display function.<br/>
 12.3.3 You change "_Is limited by entity_" to "Yes", if the values are entity-dependent.<br/>
+12.3.4 You change "_Is hierarchical dropdown_" to "Yes", if the values are organized in a parent-child relation.<br/>
 
 13. **Join parameters** <br/>
 See GLPI's [Search Engine - Join parameters](https://glpi-developer-documentation.readthedocs.io/en/master/devapi/search.html#join-parameters) documentation for more details.<br/>
