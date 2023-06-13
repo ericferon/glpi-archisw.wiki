@@ -8,7 +8,8 @@ The fields with a red border are controlled.
 The field "name" is mandatory, must be lowercase, start with a letter, followed by letters, digits or underscores.<br/>
 Some words are reserved and may not be used : id, name, completename, is_deleted, entities_id, is_recursive, sons_cache, ancestors_cache, date_mod.<br/>
 Depending on the "Search Data Type", the name must match some rules : 
-* if it is a "dropdown" list, it must end with "s_id"
+* if it is a "dropdown" list, it must end with "s_id"<br/>
+  moreover, if it's your own dropdown list, it must also start with "plugin_archisw_"
 * otherwise, it may not end with "s_id"
 4. Fill in a field "**description**"<br/>
 The field is mandatory.<br/>
@@ -71,6 +72,8 @@ In the last 2 cases, you click on the "+" sign, beside the field.<br/>
 12.3.2 You change "_Has own dropdown_" to "Yes", in the rare cases where the "other asset list" has its own (non-standard) dropdown display function.<br/>
 12.3.3 You change "_Is limited by entity_" to "Yes", if the values are entity-dependent.<br/>
 12.3.4 You change "_Is hierarchical dropdown_" to "Yes", if the values are organized in a parent-child relation.<br/>
+12.3.5 You fill in the field "_As view on table_" with the name of a table ("glpi_...") if this table is already used in another class<br/>
+12.3.6 You can specify a WHERE clause for the view (without the reserved word WHERE), in the field "_View limited by WHERE clause_".
 
 13. **Join parameters** <br/>
 See GLPI's [Search Engine - Join parameters](https://glpi-developer-documentation.readthedocs.io/en/master/devapi/search.html#join-parameters) documentation for more details.<br/>
